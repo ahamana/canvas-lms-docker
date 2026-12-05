@@ -54,6 +54,11 @@ pre-commit:
       run: pnpm exec markdownlint-cli2 --fix --no-globs {staged_files}
       stage_fixed: true
 
+    - name: shfmt
+      glob: "*.sh"
+      run: shfmt --write {staged_files}
+      stage_fixed: true
+
     - name: tombi
       glob: "*.toml"
       run: tombi format {staged_files}

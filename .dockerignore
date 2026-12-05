@@ -1,6 +1,7 @@
 .commitlintrc.json
 .devcontainer
 .dockerignore
+.editorconfig
 .env
 .git
 .github

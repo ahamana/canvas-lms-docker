@@ -1,0 +1,7 @@
+root = true
+
+[*.sh]
+binary_next_line = true
+case_indent = true
+indent_size = 2
+indent_style = space
