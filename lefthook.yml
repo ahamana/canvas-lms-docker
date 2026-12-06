@@ -74,9 +74,21 @@ pre-commit:
       run: tombi format {staged_files}
       stage_fixed: true
 
-    - name: gh-actions-lock
-      glob: .github/workflows/*
-      run: gh actions-lock --verify-local
+    - glob: .github/*
+      group:
+        parallel: true
+        jobs:
+          - name: jactionlint
+            run: jactionlint
+
+          - name: ghalint
+            run: ghalint run
+
+          - name: zizmor
+            run: zizmor --persona auditor .
+
+          - name: gh-actions-lock
+            run: gh actions-lock --verify-local
 
 commit-msg:
   jobs:
