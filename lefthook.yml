@@ -49,24 +49,30 @@ pre-commit:
       run: pnpm exec oxfmt --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
 
-    - name: markdownlint
-      glob: "*.md"
-      run: pnpm exec markdownlint-cli2 --fix --no-globs {staged_files}
-      stage_fixed: true
+    - glob: "*.md"
+      group:
+        jobs:
+          - name: markdownlint
+            run: pnpm exec markdownlint-cli2 --fix --no-globs {staged_files}
+            stage_fixed: true
 
-    - name: shfmt
-      glob: "*.sh"
-      run: shfmt --write {staged_files}
-      stage_fixed: true
+          - name: lychee
+            run: lychee --no-progress {staged_files}
+
+    - glob: "*.sh"
+      group:
+        jobs:
+          - name: shfmt
+            run: shfmt --write {staged_files}
+            stage_fixed: true
+
+          - name: shellcheck
+            run: shellcheck {staged_files}
 
     - name: tombi
       glob: "*.toml"
       run: tombi format {staged_files}
       stage_fixed: true
-
-    - name: lychee
-      glob: "*.md"
-      run: lychee --no-progress {staged_files}
 
     - name: gh-actions-lock
       glob: .github/workflows/*
