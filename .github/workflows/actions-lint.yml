@@ -83,15 +83,5 @@ jobs:
     steps:
       - *checkout
 
-      - name: Set up gh-actions-lock
-        uses: jdx/mise-action@v5.6.0
-        env: &github-token
-          GH_TOKEN: ${{ github.token }}
-        with:
-          install_args: github-cli
-          add_shims_to_path: false
-
       - name: Verify lockfile
-        shell: bash
-        env: *github-token
-        run: gh actions-lock --verify
+        uses: github/gh-actions-lock@verify/v0.5.1
