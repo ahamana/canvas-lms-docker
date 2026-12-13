@@ -88,7 +88,7 @@ pre-commit:
             run: zizmor --persona auditor .
 
           - name: gh-actions-lock
-            run: gh actions-lock --verify-local
+            run: gh-actions-lock --verify-local
 
 commit-msg:
   jobs:

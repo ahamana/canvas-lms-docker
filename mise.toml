@@ -7,8 +7,9 @@ zshrc = true
 
 [tools]
 claude = "latest"
+gh-actions-lock = "latest"
 ghalint = "latest"
-github-cli = { version = "latest", postinstall = { run = "gh extension install github/gh-actions-lock --force", when = "always" } }
+github-cli = "latest"
 hadolint = "latest"
 jactionlint = "latest"
 lychee = "latest"
