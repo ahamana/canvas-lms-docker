@@ -32,7 +32,7 @@ jobs:
           persist-credentials: false
 
       - name: Run jactionlint
-        uses: jdx/jactionlint@v2.7.1
+        uses: jdx/jactionlint@v2.7.2
 
   ghalint:
     name: ghalint
