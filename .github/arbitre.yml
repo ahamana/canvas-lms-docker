@@ -1,14 +1,14 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/jdx/jactionlint/main/schema/jactionlint-config.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jdx/arbitre/main/schema/arbitre-config.json
 # Rules are enabled by profile, and each profile includes the one before it.
-# "correctness" is what actionlint checks plus the bug detectors of jactionlint.
+# "correctness" is what actionlint checks plus the bug detectors of arbitre.
 # "default" adds the security posture and policy rules worth failing a build on.
 # "pedantic" adds the noisy and opinionated rules. The --profile flag overrides
-# this. See https://jactionlint.jdx.dev/rules for all rule IDs.
+# this. See https://arbitre.jdx.dev/rules for all rule IDs.
 profile: pedantic
 
 # Turn on the checks which query the GitHub API (impostor commits, known
 # vulnerable actions, archived repositories, ...). Same as the --online flag.
-# See https://jactionlint.jdx.dev/usage#online-checks
+# See https://arbitre.jdx.dev/usage#online-checks
 #online: false
 
 # Set the level of a rule by its ID: "error" (fails the run), "warn", "info" or
@@ -28,7 +28,7 @@ rules:
 # Config files to inherit from. Relative paths are resolved from this file. Later
 # files win and this file wins over all of them.
 #extends:
-#  - ../shared/jactionlint.yaml
+#  - ../shared/arbitre.yaml
 
 self-hosted-runner:
   # Labels of self-hosted runner in array of strings.

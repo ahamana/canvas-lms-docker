@@ -78,8 +78,8 @@ pre-commit:
       group:
         parallel: true
         jobs:
-          - name: jactionlint
-            run: jactionlint
+          - name: arbitre
+            run: arbitre
 
           - name: ghalint
             run: ghalint run

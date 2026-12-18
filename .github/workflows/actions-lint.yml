@@ -17,8 +17,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  jactionlint:
-    name: jactionlint
+  arbitre:
+    name: arbitre
     runs-on: ubuntu-slim
     timeout-minutes: 15
     permissions:
@@ -31,8 +31,8 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Run jactionlint
-        uses: jdx/jactionlint@v2.7.2
+      - name: Run arbitre
+        uses: jdx/arbitre@v3.0.0
 
   ghalint:
     name: ghalint

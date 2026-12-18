@@ -6,12 +6,12 @@ bashrc = true
 zshrc = true
 
 [tools]
+arbitre = "latest"
 claude = "latest"
 gh-actions-lock = "latest"
 ghalint = "latest"
 github-cli = "latest"
 hadolint = "latest"
-jactionlint = "latest"
 lychee = "latest"
 node = "lts"
 pnpm = "latest"
