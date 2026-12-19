@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'github/gh-actions-lock@verify/v0.5.1'
         - 'jdx/arbitre@v3.0.0'
-        - 'jdx/mise-action@v5.6.1'
+        - 'jdx/mise-action@v5.6.2'
         - 'zizmorcore/zizmor-action@v0.9.2'
     '.github/workflows/auto-author-assign.yml':
         - 'toshimaru/auto-author-assign@v3.1.1'
@@ -123,9 +123,9 @@ dependencies:
         repo_id: 1404951382
         uses:
             - 'github/codeql-action@2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2'
-    'jdx/mise-action@v5.6.1':
-        ref: 'v5.6.1'
-        commit: 'sha1-ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd'
+    'jdx/mise-action@v5.6.2':
+        ref: 'v5.6.2'
+        commit: 'sha1-409a78585f16b1cb5a75497118d8054c35839b01'
         owner_id: 216188
         repo_id: 738284564
     'lycheeverse/lychee-action@v2.9.0':
