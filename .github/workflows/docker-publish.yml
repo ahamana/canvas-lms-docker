@@ -77,7 +77,7 @@ jobs:
           images: ${{ env.REGISTRY_IMAGE }}
           tags: ruby${{ matrix.ruby-version }}-${{ matrix.os }}
 
-      - name: Build and push by digest # jactionlint ignore=cache-poisoning
+      - name: Build and push by digest # arbitre ignore=cache-poisoning
         id: build-push
         uses: docker/build-push-action@v7.4.0
         env:
