@@ -4,6 +4,6 @@
     "@commitlint/config-conventional": "^21.3.0",
     "lefthook": "^2.3.3",
     "markdownlint-cli2": "^0.25.0",
-    "oxfmt": "^0.83.0"
+    "oxfmt": "^0.84.0"
   }
 }
