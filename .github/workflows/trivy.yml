@@ -37,6 +37,7 @@ jobs:
           scan-ref: ${{ github.repository_owner }}/canvas-lms:ruby${{ matrix.ruby-version }}-${{ matrix.os }}
           scanners: vuln
           output: trivy.txt
+          version: latest
 
       - name: Publish Trivy Output to Summary
         shell: bash
