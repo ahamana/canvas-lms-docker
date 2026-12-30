@@ -25,7 +25,6 @@ jobs:
           - debian
         ruby-version: &ruby-version
           - "3.4"
-          - "4.0"
         platform:
           - linux/amd64
           - linux/arm64
