@@ -1,0 +1,24 @@
+name: mise Upgrade
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: 0 0 * * *
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}
+
+jobs:
+  mise-upgrade:
+    name: mise Upgrade
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Open and update mise's upgrade pull requests
+        uses: jdx/mise-action/upgrade@v5.7.1

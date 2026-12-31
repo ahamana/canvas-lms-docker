@@ -20,3 +20,6 @@ shfmt = "latest"
 task = "latest"
 tombi = "latest"
 zizmor = "latest"
+
+[upgrade_prs.groups.tools]
+tools = ["*"]
