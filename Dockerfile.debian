@@ -26,14 +26,9 @@ apt-get install -y --no-install-recommends \
     libxmlsec1-dev
 EOF
 
-ADD --link https://api.github.com/repos/instructure/canvas-lms/git/refs/heads/${GIT_BRANCH} /dev/null
-ADD --link https://api.github.com/repos/instructure/QTIMigrationTool/git/refs/heads/ /dev/null
-
-RUN <<EOF
-git clone -b ${GIT_BRANCH} --depth 1 https://github.com/instructure/canvas-lms.git ${CANVAS_HOME}
+ADD --link https://github.com/instructure/canvas-lms.git#${GIT_BRANCH} ${CANVAS_HOME}
 # https://github.com/instructure/QTIMigrationTool/wiki
-git clone --depth 1 https://github.com/instructure/QTIMigrationTool.git ${CANVAS_HOME}/vendor/QTIMigrationTool
-EOF
+ADD --link https://github.com/instructure/QTIMigrationTool.git ${CANVAS_HOME}/vendor/QTIMigrationTool
 
 WORKDIR ${CANVAS_HOME}
 
@@ -92,10 +87,6 @@ rm \
     ./*.json \
     ./*.md \
     ./*.ts
-find . \
-    -type d \
-    -name .git \
-    -exec rm -rf {} +
 find . \
     -type f \
     \( \
