@@ -46,6 +46,7 @@ rm -rf \
     .github \
     .storybook \
     .vscode \
+    .yardoc \
     build \
     doc \
     docker-compose \
