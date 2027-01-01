@@ -74,6 +74,10 @@ pre-commit:
       run: tombi format {staged_files}
       stage_fixed: true
 
+    - name: hadolint
+      glob: Dockerfile.*
+      run: hadolint {staged_files}
+
     - glob: .github/*
       group:
         parallel: true

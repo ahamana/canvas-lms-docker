@@ -6,6 +6,7 @@
 .git
 .github
 .gitignore
+.hadolint.yml
 .lefthookrc
 .markdownlint-cli2.jsonc
 .oxfmtrc.json
