@@ -21,4 +21,4 @@ jobs:
 
     steps:
       - name: Open and update mise's upgrade pull requests
-        uses: jdx/mise-action/upgrade@v5.7.1
+        uses: jdx/mise-action/upgrade@v5.8.0
