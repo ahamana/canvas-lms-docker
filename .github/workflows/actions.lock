@@ -8,7 +8,7 @@ workflows:
         - 'github/gh-actions-lock@verify/v0.5.1'
         - 'jdx/arbitre@v3.2.0'
         - 'jdx/mise-action@v5.8.0'
-        - 'zizmorcore/zizmor-action@v0.9.2'
+        - 'zizmorcore/zizmor-action@v0.10.0'
     '.github/workflows/auto-author-assign.yml':
         - 'toshimaru/auto-author-assign@v3.1.1'
     '.github/workflows/delete-actions-cache.yml':
@@ -113,9 +113,9 @@ dependencies:
         commit: 'sha1-2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2'
         owner_id: 9919
         repo_id: 259445878
-    'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066':
-        ref: 'v4.39.3'
-        commit: 'sha1-33d7b85da1a04171e211befe2c739303b9a4c066'
+    'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
     'github/gh-actions-lock@verify/v0.5.1':
@@ -158,10 +158,10 @@ dependencies:
         commit: 'sha1-ab45c03c4f82162f880096a984a1fe1e7775a292'
         owner_id: 803398
         repo_id: 781216234
-    'zizmorcore/zizmor-action@v0.9.2':
-        ref: 'v0.9.2'
-        commit: 'sha1-1b4550e929643b8b26a62303c6bd64814271a4f1'
+    'zizmorcore/zizmor-action@v0.10.0':
+        ref: 'v0.10.0'
+        commit: 'sha1-1e39f8d373aa54ec2f761ee0c382a90848d21b38'
         owner_id: 210636713
         repo_id: 985558803
         uses:
-            - 'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066'
+            - 'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
